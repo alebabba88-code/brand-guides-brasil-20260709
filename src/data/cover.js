@@ -1,0 +1,1 @@
+export const coverSrc = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAFgwJ/lL3i8wAAAABJRU5ErkJggg==";
